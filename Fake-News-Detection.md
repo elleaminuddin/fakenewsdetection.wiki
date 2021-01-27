@@ -36,21 +36,32 @@ i. [Project Planning](https://github.com/elleaminuddin/fakenewsdetection/blob/ma
 
 ##  Deliverables:
 
-[insert] Define specific completed deliverables by the end of the project.
+**1. Project Delivarables**
+* Project Plan
+* Final Project Report
+* Lesson Learned Report
+* Project Completion Form
+* Close Contract
 
-[insert]
-
-[insert]
+**2. Product Delivarables**
+* A system that able to detect and differentiate the fake news from the real ones
 
 ##  Tasks and Estimated Costs
-
-Task	Estimated Costs	Notes
-Furniture	$1,000	
-Decorations	$250	wall art
-TOTAL	$1,250	estimated
+| Task  | Estimated Costs($) | Notes |
+| --- | --- | --- |
+| Acquisition | 449,460 | Preparation before start the development process of the system |
+| Design | 140,340 | Data collection, system design |
+| Restoration | 62,400 | Installation of software & materials required, system maintenance |
+| TOTAL	| 652,200 | Estimated total |
 
 ##  Milestone Chart
-Milestone	Scheduled Completion	Actual Completion
+| Milestone | Scheduled Completion | Actual Completion |
+| --- | --- | --- |
+| Planning | 10 February 2021 |  |
+| Design | 10 March 2021 |  |
+| Development | 30 March 2021 |  |
+| Testing | 21 April 2021 |  |
+| Implementation | 30 April 2021 |  |
 
 # D. Executing the Project
 ## Design
