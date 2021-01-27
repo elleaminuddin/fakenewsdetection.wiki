@@ -30,7 +30,7 @@ Welcome to the fakenewsdetection wiki!
 
 # B. Planning the Project
 
-i. Planning the Project(https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Project%20Planning.pdf)
+i. [Project Planning](iv. [Close Contract](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Closing%20Contract%20Fake%20News%20Detection.pdf)
 ## Project Management Life-Cycle
 
 [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
