@@ -12,11 +12,11 @@ Welcome to the fakenewsdetection wiki!
 
   _1. Elle Aliz Binti Aminuddin_
 
-  _2. Amirah Nabilah binti Ahmad Nazari_
+  _2. Thitthima A/P Wat_
 
   _3. Gion Min Ming_
 
-  _4. Thitthima A/P Wat_
+  _4. Amirah Nabilah Binti Ahmad Nazari_
 
 **Objectives:**
 
@@ -30,7 +30,7 @@ Welcome to the fakenewsdetection wiki!
 
 # B. Planning the Project
 
-i. Planning the Project(
+i. Planning the Project(https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Project%20Planning.pdf)
 ## Project Management Life-Cycle
 
 [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
