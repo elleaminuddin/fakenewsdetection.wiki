@@ -1,1 +1,1 @@
-Welcome to the fakenewsdetection wiki!
+This is the Fake News Detection system created by us. Head on over to [WIKI](https://github.com/elleaminuddin/fakenewsdetection/wiki/Fake-News-Detection) for more information.
