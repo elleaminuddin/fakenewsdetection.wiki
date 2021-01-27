@@ -4,28 +4,28 @@ Welcome to the fakenewsdetection wiki!
 
 ## Project Summary
 
-**Customer:** 
+**Customer: Astro AWANI Network Sdn. Bhd** 
 
 **Project name: Fake News Detection**
 
 **Team Members:**
 
-_1. Elle Aliz Binti Aminuddin_
+  _1. Elle Aliz Binti Aminuddin_
 
-_2. Amirah Nabilah binti Ahmad Nazari_
+  _2. Amirah Nabilah binti Ahmad Nazari_
 
-_3. Gion Min Ming_
+  _3. Gion Min Ming_
 
-_4. Thitthima A/P Wat_
+  _4. Thitthima A/P Wat_
 
 **Objectives:**
 
-_1. To create a fake news detection system to differentiate fake news from real ones._
+  _* To create a fake news detection system to differentiate fake news from real ones._
 
-_2. To stop the spread of disinformation and fake news with AI-powered fact-checking and_
-_image verification_
+  _*  To stop the spread of disinformation and fake news with AI-powered fact-checking and_
+  _image verification_
 
-_3. To determine whether or not the information is reliable._
+  _*  To determine whether or not the information is reliable._
 
 
 # B. Planning the Project
