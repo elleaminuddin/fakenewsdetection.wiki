@@ -4,15 +4,15 @@ Welcome to the fakenewsdetection wiki!
 
 ## Project Summary
 
-**Customer:** [insert]
+**Customer:** 
 
-**Project name:** [insert]
+**Project name: Fake News Detection **
 
 **Team Members:**
 
 Elle Aliz Binti Aminuddin
 
-Amirah Nabilah
+Amirah Nabilah binti Ahmad Nazari
 
 Gion Min Ming
 
@@ -22,11 +22,13 @@ Thitthima A/P Wat
 
 Break out the project goal into more specific objectives
 
-[insert]
+1. To create a fake news detection system to differentiate fake news from real ones.
 
-[insert]
+2. To stop the spread of disinformation and fake news with AI-powered fact-checking and
+image verification
 
-[insert]
+3. To determine whether or not the information is reliable.
+
 
 # B. Planning the Project
 
@@ -83,7 +85,7 @@ Milestone	Scheduled Completion	Actual Completion
 [INSERT your output or result from your project]
 
 # E. Completing The Project
- i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]
+ i. [Acceptance/Project Completion Form Sign-Off](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/customer%20acceptance.PNG)
  ii. [INSERT Lessons Learned Document (insert DOC)]
  iii. [INSERT Final Project Report (insert REPORT))]
  iv. [IClose Contract (insert CONTRACT))]
