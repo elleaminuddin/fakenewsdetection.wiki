@@ -6,7 +6,7 @@ Welcome to the fakenewsdetection wiki!
 
 **Customer:** 
 
-**Project name: Fake News Detection **
+Project name: Fake News Detection
 
 **Team Members:**
 
