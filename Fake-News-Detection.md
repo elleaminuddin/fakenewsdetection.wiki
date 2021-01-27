@@ -6,28 +6,26 @@ Welcome to the fakenewsdetection wiki!
 
 **Customer:** 
 
-Project name: Fake News Detection
+**Project name: Fake News Detection**
 
 **Team Members:**
 
-Elle Aliz Binti Aminuddin
+_1. Elle Aliz Binti Aminuddin_
 
-Amirah Nabilah binti Ahmad Nazari
+_2. Amirah Nabilah binti Ahmad Nazari_
 
-Gion Min Ming
+_3. Gion Min Ming_
 
-Thitthima A/P Wat
+_4. Thitthima A/P Wat_
 
- Objectives:
+**Objectives:**
 
-Break out the project goal into more specific objectives
+_1. To create a fake news detection system to differentiate fake news from real ones._
 
-1. To create a fake news detection system to differentiate fake news from real ones.
+_2. To stop the spread of disinformation and fake news with AI-powered fact-checking and_
+_image verification_
 
-2. To stop the spread of disinformation and fake news with AI-powered fact-checking and
-image verification
-
-3. To determine whether or not the information is reliable.
+_3. To determine whether or not the information is reliable._
 
 
 # B. Planning the Project
