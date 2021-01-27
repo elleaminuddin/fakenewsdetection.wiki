@@ -86,8 +86,11 @@ Milestone	Scheduled Completion	Actual Completion
 
 # E. Completing The Project
  i. [Acceptance/Project Completion Form Sign-Off](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/customer%20acceptance.PNG)
- ii. [INSERT Lessons Learned Document (insert DOC)]
- iii. [INSERT Final Project Report (insert REPORT))]
- iv. [IClose Contract (insert CONTRACT))]
+
+ ii. [Lessons Learned](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Lessons%20Learned.pdf)
+
+ iii. Final Project Report
+
+ iv. [Close Contract](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Closing%20Contract%20Fake%20News%20Detection.pdf)
 
 # F. Project Presentation
