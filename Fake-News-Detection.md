@@ -31,27 +31,6 @@ Welcome to the fakenewsdetection wiki!
 # B. Planning the Project
 
 i. [Project Planning](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Project%20Planning.pdf)
-## Project Management Life-Cycle
-
-[insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
-[
-
-## Risk Identification Chart (Quality, Cost, Time)
-
-Control Element	What is likely to go wrong?	How and when will I know?	What will I do about it?
-Quality			
-Cost			
-Time		
-	
- ## Responsibility Assignment Matrices (RAM) :
-
-[insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
-
-[Insert List for each of the members for their Roles and Responsibilities).]
-
-##  Project Planning Summary:
-
-Modules/Components	Budget	Schedule	Responsibility
 
 # C. Implementing the Project Plan
 
