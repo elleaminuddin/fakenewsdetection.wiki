@@ -83,7 +83,7 @@ Welcome to the fakenewsdetection wiki!
 
  ii. [Lessons Learned](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Lessons%20Learned.pdf)
 
- iii. [Final Project Report](https://github.com/elleaminuddin/fakenewsdetection/wiki/Fake-News-Detection)
+ iii. [Final Project Report](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Fake%20News%20Detection%20Final%20Report.pdf)
 
  iv. [Close Contract](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Closing%20Contract%20Fake%20News%20Detection.pdf)
 
