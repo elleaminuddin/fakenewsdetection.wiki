@@ -56,17 +56,17 @@ Welcome to the fakenewsdetection wiki!
 | --- | --- | --- |
 | Acquisition | 449,460 | Preparation before start the development process of the system |
 | Design | 140,340 | Data collection, system design |
-| Restoration | 62,400 | Installation of software & materials required, system maintenance |
-| TOTAL	| 652,200 | Estimated total |
+| Restoration | 17,000 | Installation of software & materials required, system maintenance |
+| TOTAL	| 606,800 | Estimated total |
 
 ##  Milestone Chart
 | Milestone | Scheduled Completion | Actual Completion |
 | --- | --- | --- |
-| Planning | 10 February 2021 |  |
-| Design | 10 March 2021 |  |
-| Development | 30 March 2021 |  |
-| Testing | 21 April 2021 |  |
-| Implementation | 30 April 2021 |  |
+| Planning | 10 February 2021 | 12 February 2021 |
+| Design | 10 March 2021 | 11 March 2021 |
+| Development | 30 March 2021 | 5 April 2021 |
+| Testing | 21 April 2021 | 22 April 2021 |
+| Implementation | 30 April 2021 | 30 April 2021 |
 
 # D. Executing the Project
 ## Design
