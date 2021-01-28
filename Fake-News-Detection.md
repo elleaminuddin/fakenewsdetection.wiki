@@ -23,7 +23,7 @@ Welcome to the fakenewsdetection wiki!
   _1.  To create a fake news detection system to differentiate fake news from real ones._
 
   _2.  To stop the spread of disinformation and fake news with AI-powered fact-checking and_
-  _image verification_
+  _image verification._
 
   _3.  To determine whether or not the information is reliable._
 
