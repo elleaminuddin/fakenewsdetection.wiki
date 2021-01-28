@@ -78,7 +78,7 @@ i. [Project Planning](https://github.com/elleaminuddin/fakenewsdetection/blob/ma
 
  ii. [Lessons Learned](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Lessons%20Learned.pdf)
 
- iii. Final Project Report
+ iii. [Final Project Report](https://github.com/elleaminuddin/fakenewsdetection/wiki/Fake-News-Detection)
 
  iv. [Close Contract](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Closing%20Contract%20Fake%20News%20Detection.pdf)
 
