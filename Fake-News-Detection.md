@@ -30,7 +30,12 @@ Welcome to the fakenewsdetection wiki!
 
 # B. Planning the Project
 
-i. [Project Planning](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Project%20Planning.pdf)
+[Project Planning](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Project%20Planning.pdf)
+1. Project Management Life Cycle
+2. Risk Identification Chart
+3. Responsibility Assignment Matrices (RAM)
+4. Members' Roles and Responsibilities
+5. Modules/Components Budget Schedule Responsibility
 
 # C. Implementing the Project Plan
 
