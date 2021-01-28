@@ -81,7 +81,7 @@ Welcome to the fakenewsdetection wiki!
 # E. Completing The Project
  i. [Acceptance/Project Completion Form Sign-Off](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/customer%20acceptance.PNG)
 
- ii. [Lessons Learned](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Lessons%20Learned.pdf)
+ ii. [Lessons Learned](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Lessons%20Learned%20Fake%20News%20Detection.pdf)
 
  iii. [Final Project Report](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Fake%20News%20Detection%20Final%20Report.pdf)
 
