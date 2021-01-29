@@ -70,7 +70,6 @@ Welcome to the fakenewsdetection wiki!
 
 # D. Executing the Project
 ## User Interface Design 
-![](file:///C:/Users/User/OneDrive/Desktop/UTeM/Sem5/AIMP/Project/UI1.PNG)
 
 ***
 
