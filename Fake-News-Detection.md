@@ -69,8 +69,11 @@ Welcome to the fakenewsdetection wiki!
 | Implementation | 30 April 2021 | 30 April 2021 |
 
 # D. Executing the Project
-## Design
-[INSERT your Design - Diagrams]
+## User Interface Design 
+![](file:///C:/Users/User/OneDrive/Desktop/UTeM/Sem5/AIMP/Project/UI1.PNG)
+
+***
+
 
 ## Coding
 [INSERT your coding - screen capture of your coding]
@@ -88,3 +91,4 @@ Welcome to the fakenewsdetection wiki!
  iv. [Close Contract](https://github.com/elleaminuddin/fakenewsdetection/blob/main/Progress%20and%20Files/Closing%20Contract%20Fake%20News%20Detection.pdf)
 
 # F. Project Presentation
+***
