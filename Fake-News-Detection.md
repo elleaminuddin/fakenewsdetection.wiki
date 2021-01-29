@@ -77,11 +77,45 @@ Flow Diagram
 Web Scraping using beautifulsoup
 ![Web Scraping](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/WebScraping.PNG)
 
+This is an example of the coding for web scraping. We use BeautifulSoup for the process. First, we need to import it. After that we need to request from the link. After that, we find the data that we want and scraping it. At the end we save it in txt form. We keep doing this with other data and some of them we are scraping it from a table.
+
+### Algorithms during the testing phase and its' output
+1. Naive Bayes Classifier
+![Naive Bayes Coding](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Naive%20Bayes.PNG)
+
+Firstly, we initialize a multinomial Naive Bayes classifier. Next, we fit the classifier to the training data and predicted tags will be created. Then we apply the test model in the algorithms. After that the confusion matrix and the accuracy of this model are calculated. Lastly the precision, recall, f1-score and support for REAL and FAKE news are calculated. 
+
+![Naive Bayes Output](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/NB_code.PNG)
+
+2. Passive Aggressive Algorithms Classifier
+![PAC code](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/PassiveAgre.PNG)
+
+In passive aggressive classifier, firstly the passive aggressive classifier is initialized. After that, the classifier is fitted to the training data and the tags are created. The algorithm is applied to the testing data and accuracy for this model is calculated. Lastly, the precision, recall, f1-score and support for REAL and FAKE news are calculated. 
+
+![PAC output](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/PAC_code.PNG)
+
+3. Support Vector Machine Classifier
+![SVM code](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/SVM.PNG)
+
+SVM algorithm is applied to the training and testing data. After that, the accuracy, precision, recall, f1 score and support are calculated.
+
+![SVM output](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/SVM_code.PNG)
+
+4. Stochastic Gradient Descent Classifier
+![SGD code](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Stochastic.PNG)
+
+For Stochastic Gradient Descent Classifier, the training and testing data are applied in the model. After that, the accuracy, precision, recall, f1 score and support are calculated.
+
+![SGD output](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/SGDC_code.PNG)
+
 ## Project Result
 
 ![Interface](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output1.PNG)
-
+`_System interface_`
 ![Output for Real News](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output2.PNG)
+`_Real News detected_`
+![Output for Fake News](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output3.PNG)
+`_Fake News detected_`
 
 # E. Completing The Project
  i. [Acceptance/Project Completion Form Sign-Off](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/customer%20acceptance.PNG)
