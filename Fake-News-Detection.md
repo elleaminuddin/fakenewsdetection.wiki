@@ -112,8 +112,10 @@ For Stochastic Gradient Descent Classifier, the training and testing data are ap
 
 ![Interface](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output1.PNG)
 _System interface_
+
 ![Output for Real News](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output2.PNG)
 _Real News detected_
+
 ![Output for Fake News](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output3.PNG)
 _Fake News detected_
 
