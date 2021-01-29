@@ -69,16 +69,19 @@ Welcome to the fakenewsdetection wiki!
 | Implementation | 30 April 2021 | 30 April 2021 |
 
 # D. Executing the Project
-## User Interface Design 
-
-***
-
+## Design 
+Flow Diagram
+![Flow Diagram](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Flow.PNG)
 
 ## Coding
-[INSERT your coding - screen capture of your coding]
+Web Scraping using beautifulsoup
+![Web Scraping](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/WebScraping.PNG)
 
 ## Project Result
-[INSERT your output or result from your project]
+
+![Interface](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output1.PNG)
+
+![Output for Real News](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/Output2.PNG)
 
 # E. Completing The Project
  i. [Acceptance/Project Completion Form Sign-Off](https://github.com/elleaminuddin/fakenewsdetection/blob/main/images/customer%20acceptance.PNG)
