@@ -134,4 +134,4 @@ _Fake News detected_
 
 # F. Project Presentation
 ***
-[Presentation Video](https://youtu.be/pTqdwtBJalg)
+[Presentation Video](https://youtu.be/-aBeRmV61_c)
